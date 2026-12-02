@@ -665,3 +665,11 @@ timestamp_utc,event,region,provider,model,input_usd_per_1m,output_usd_per_1m,pre
 2026-11-25T02:21:54Z,new,USA,OpenAI,gpt-6.2-sol-healthcare,2.0,10.0,,,community
 2026-11-25T17:07:56Z,new,USA,xAI,grok-4.6-latest,2.0,6.0,,,community
 2026-11-25T17:07:56Z,new,USA,xAI,grok-4.7-latest,2.0,6.0,,,community
+2026-12-02T02:13:41Z,change,USA,Google (Gemini),gemini-4-argon,4.0,20.0,2.0,10.0,community
+2026-12-02T02:13:41Z,change,USA,Google (Gemini),gemini-4-carbon,4.0,20.0,2.0,10.0,community
+2026-12-02T02:13:41Z,change,EU,Mistral AI,voxtral-small-2507,0.1,0.3,0.1,0.4,community
+2026-12-02T02:13:41Z,change,EU,Mistral AI,voxtral-small-latest,0.1,0.3,0.1,0.4,community
+2026-12-02T02:13:41Z,change,USA,OpenAI,daybreak-blue-latest,5.0,30.0,4.0,20.0,community
+2026-12-02T02:13:41Z,change,USA,OpenAI,gpt-5.6,5.0,30.0,4.0,20.0,community
+2026-12-02T02:13:41Z,change,USA,OpenAI,gpt-5.6-sol,5.0,30.0,4.0,20.0,community
+2026-12-02T02:13:41Z,change,USA,OpenAI,gpt-daybreak-blue-latest,5.0,30.0,4.0,20.0,community
