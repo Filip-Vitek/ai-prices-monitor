@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-08T18:14:02Z",
-  "model_count": 339,
+  "checked_at_utc": "2026-12-09T03:43:52Z",
+  "model_count": 342,
   "models": {
     "anthropic::claude-fable-5": {
       "input_usd_per_1m": 10.0,
@@ -231,15 +231,6 @@
       "released": "2024-04-03",
       "source": "community"
     },
-    "dashscope::qwen-plus": {
-      "input_usd_per_1m": 0.4,
-      "model": "qwen-plus",
-      "output_usd_per_1m": 1.2,
-      "provider": "Alibaba (Qwen)",
-      "region": "China",
-      "released": "2024-01-25",
-      "source": "community"
-    },
     "dashscope::qwen-plus-2025-01-25": {
       "input_usd_per_1m": 0.4,
       "model": "qwen-plus-2025-01-25",
@@ -345,9 +336,45 @@
       "region": "China",
       "source": "community"
     },
+    "dashscope::qwen3.5-flash": {
+      "input_usd_per_1m": 0.1,
+      "model": "qwen3.5-flash",
+      "output_usd_per_1m": 0.4,
+      "provider": "Alibaba (Qwen)",
+      "region": "China",
+      "released": "2026-02-23",
+      "source": "community"
+    },
+    "dashscope::qwen3.5-flash-2026-02-23": {
+      "input_usd_per_1m": 0.1,
+      "model": "qwen3.5-flash-2026-02-23",
+      "output_usd_per_1m": 0.4,
+      "provider": "Alibaba (Qwen)",
+      "region": "China",
+      "released": "2026-02-23",
+      "source": "community"
+    },
     "dashscope::qwen3.7-max": {
       "input_usd_per_1m": 2.5,
       "model": "qwen3.7-max",
+      "output_usd_per_1m": 7.5,
+      "provider": "Alibaba (Qwen)",
+      "region": "China",
+      "released": "2026-05-21",
+      "source": "community"
+    },
+    "dashscope::qwen3.7-max-2026-05-20": {
+      "input_usd_per_1m": 2.5,
+      "model": "qwen3.7-max-2026-05-20",
+      "output_usd_per_1m": 7.5,
+      "provider": "Alibaba (Qwen)",
+      "region": "China",
+      "released": "2026-05-21",
+      "source": "community"
+    },
+    "dashscope::qwen3.7-max-2026-06-08": {
+      "input_usd_per_1m": 2.5,
+      "model": "qwen3.7-max-2026-06-08",
       "output_usd_per_1m": 7.5,
       "provider": "Alibaba (Qwen)",
       "region": "China",

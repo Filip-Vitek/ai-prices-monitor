@@ -673,3 +673,8 @@ timestamp_utc,event,region,provider,model,input_usd_per_1m,output_usd_per_1m,pre
 2026-12-02T02:13:41Z,change,USA,OpenAI,gpt-5.6,5.0,30.0,4.0,20.0,community
 2026-12-02T02:13:41Z,change,USA,OpenAI,gpt-5.6-sol,5.0,30.0,4.0,20.0,community
 2026-12-02T02:13:41Z,change,USA,OpenAI,gpt-daybreak-blue-latest,5.0,30.0,4.0,20.0,community
+2026-12-09T03:43:52Z,new,China,Alibaba (Qwen),qwen3.5-flash,0.1,0.4,,,community
+2026-12-09T03:43:52Z,new,China,Alibaba (Qwen),qwen3.5-flash-2026-02-23,0.1,0.4,,,community
+2026-12-09T03:43:52Z,new,China,Alibaba (Qwen),qwen3.7-max-2026-05-20,2.5,7.5,,,community
+2026-12-09T03:43:52Z,new,China,Alibaba (Qwen),qwen3.7-max-2026-06-08,2.5,7.5,,,community
+2026-12-09T03:43:52Z,removed,China,Alibaba (Qwen),qwen-plus,,,0.4,1.2,community
