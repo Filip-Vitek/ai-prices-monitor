@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T20:47:55Z",
+  "checked_at_utc": "2026-12-10T22:31:58Z",
   "model_count": 342,
   "models": {
     "anthropic::claude-fable-5": {
@@ -2969,7 +2969,7 @@
       "output_usd_per_1m": 4.4,
       "provider": "Zhipu (GLM / Z.ai)",
       "region": "China",
-      "released": "2026-06-13",
+      "released": "2026-06-16",
       "source": "community"
     },
     "zai::glm-5.3": {
@@ -2996,7 +2996,7 @@
       "output_usd_per_1m": 4.0,
       "provider": "Zhipu (GLM / Z.ai)",
       "region": "China",
-      "released": "2026-04-01",
+      "released": "2026-04-02",
       "source": "community"
     }
   },
