@@ -678,3 +678,4 @@ timestamp_utc,event,region,provider,model,input_usd_per_1m,output_usd_per_1m,pre
 2026-12-09T03:43:52Z,new,China,Alibaba (Qwen),qwen3.7-max-2026-05-20,2.5,7.5,,,community
 2026-12-09T03:43:52Z,new,China,Alibaba (Qwen),qwen3.7-max-2026-06-08,2.5,7.5,,,community
 2026-12-09T03:43:52Z,removed,China,Alibaba (Qwen),qwen-plus,,,0.4,1.2,community
+2026-12-11T23:21:08Z,new,USA,OpenAI,gpt-6.3-astra,8.0,40.0,,,community

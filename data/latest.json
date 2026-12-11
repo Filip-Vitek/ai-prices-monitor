@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-10T22:31:58Z",
-  "model_count": 342,
+  "checked_at_utc": "2026-12-11T23:21:08Z",
+  "model_count": 343,
   "models": {
     "anthropic::claude-fable-5": {
       "input_usd_per_1m": 10.0,
@@ -2217,6 +2217,15 @@
       "provider": "OpenAI",
       "region": "USA",
       "released": "2026-11-24",
+      "source": "community"
+    },
+    "openai::gpt-6.3-astra": {
+      "input_usd_per_1m": 8.0,
+      "model": "gpt-6.3-astra",
+      "output_usd_per_1m": 40.0,
+      "provider": "OpenAI",
+      "region": "USA",
+      "released": "2026-12-11",
       "source": "community"
     },
     "openai::gpt-audio": {
