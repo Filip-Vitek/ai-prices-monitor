@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-13T21:24:54Z",
+  "checked_at_utc": "2026-12-15T01:29:10Z",
   "model_count": 344,
   "models": {
     "anthropic::claude-fable-5": {
@@ -448,7 +448,7 @@
       "output_usd_per_1m": 1.2,
       "provider": "DeepSeek",
       "region": "China",
-      "released": "2026-10-17",
+      "released": "2026-12-14",
       "source": "vendor"
     },
     "deepseek::deepseek-r1": {
@@ -489,7 +489,7 @@
       "output_usd_per_1m": 1.2,
       "provider": "DeepSeek",
       "region": "China",
-      "released": "2026-10-17",
+      "released": "2026-12-14",
       "source": "community"
     },
     "deepseek::deepseek-v4-flash-vision-exp": {
@@ -498,7 +498,7 @@
       "output_usd_per_1m": 1.2,
       "provider": "DeepSeek",
       "region": "China",
-      "released": "2026-10-17",
+      "released": "2026-12-14",
       "source": "community"
     },
     "deepseek::deepseek-v4-pro": {
