@@ -680,3 +680,7 @@ timestamp_utc,event,region,provider,model,input_usd_per_1m,output_usd_per_1m,pre
 2026-12-09T03:43:52Z,removed,China,Alibaba (Qwen),qwen-plus,,,0.4,1.2,community
 2026-12-11T23:21:08Z,new,USA,OpenAI,gpt-6.3-astra,8.0,40.0,,,community
 2026-12-12T22:01:31Z,new,China,Zhipu (GLM / Z.ai),glm-5.4,1.4,4.4,,,community
+2026-12-16T02:15:02Z,new,USA,Google (Gemini),lyria-4,0.0,0.0,,,community
+2026-12-16T02:15:02Z,new,USA,OpenAI,gpt-6-luna-healthcare,0.1,0.5,,,community
+2026-12-16T02:15:02Z,new,USA,OpenAI,gpt-6.1-terra-healthcare,1.0,5.0,,,community
+2026-12-16T02:15:02Z,new,USA,OpenAI,gpt-6.3-astra-healthcare,8.0,40.0,,,community

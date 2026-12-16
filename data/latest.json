@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-15T01:29:10Z",
-  "model_count": 344,
+  "checked_at_utc": "2026-12-16T02:15:02Z",
+  "model_count": 348,
   "models": {
     "anthropic::claude-fable-5": {
       "input_usd_per_1m": 10.0,
@@ -828,6 +828,14 @@
       "input_usd_per_1m": 0,
       "model": "learnlm-1.5-pro-experimental",
       "output_usd_per_1m": 0,
+      "provider": "Google (Gemini)",
+      "region": "USA",
+      "source": "community"
+    },
+    "gemini::lyria-4": {
+      "input_usd_per_1m": 0.0,
+      "model": "lyria-4",
+      "output_usd_per_1m": 0.0,
       "provider": "Google (Gemini)",
       "region": "USA",
       "source": "community"
@@ -2130,6 +2138,15 @@
       "released": "2026-09-22",
       "source": "community"
     },
+    "openai::gpt-6-luna-healthcare": {
+      "input_usd_per_1m": 0.1,
+      "model": "gpt-6-luna-healthcare",
+      "output_usd_per_1m": 0.5,
+      "provider": "OpenAI",
+      "region": "USA",
+      "released": "2026-12-11",
+      "source": "community"
+    },
     "openai::gpt-6-rosalind": {
       "input_usd_per_1m": 10.0,
       "model": "gpt-6-rosalind",
@@ -2172,6 +2189,15 @@
       "provider": "OpenAI",
       "region": "USA",
       "released": "2026-10-26",
+      "source": "community"
+    },
+    "openai::gpt-6.1-terra-healthcare": {
+      "input_usd_per_1m": 1.0,
+      "model": "gpt-6.1-terra-healthcare",
+      "output_usd_per_1m": 5.0,
+      "provider": "OpenAI",
+      "region": "USA",
+      "released": "2026-12-11",
       "source": "community"
     },
     "openai::gpt-6.2-astra": {
@@ -2222,6 +2248,15 @@
     "openai::gpt-6.3-astra": {
       "input_usd_per_1m": 8.0,
       "model": "gpt-6.3-astra",
+      "output_usd_per_1m": 40.0,
+      "provider": "OpenAI",
+      "region": "USA",
+      "released": "2026-12-11",
+      "source": "community"
+    },
+    "openai::gpt-6.3-astra-healthcare": {
+      "input_usd_per_1m": 8.0,
+      "model": "gpt-6.3-astra-healthcare",
       "output_usd_per_1m": 40.0,
       "provider": "OpenAI",
       "region": "USA",
