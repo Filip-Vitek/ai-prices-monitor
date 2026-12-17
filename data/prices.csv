@@ -684,3 +684,7 @@ timestamp_utc,event,region,provider,model,input_usd_per_1m,output_usd_per_1m,pre
 2026-12-16T02:15:02Z,new,USA,OpenAI,gpt-6-luna-healthcare,0.1,0.5,,,community
 2026-12-16T02:15:02Z,new,USA,OpenAI,gpt-6.1-terra-healthcare,1.0,5.0,,,community
 2026-12-16T02:15:02Z,new,USA,OpenAI,gpt-6.3-astra-healthcare,8.0,40.0,,,community
+2026-12-17T22:00:01Z,new,EU,Mistral AI,mistral-5-0-flash,0.21,0.6,,,community
+2026-12-17T22:00:01Z,new,EU,Mistral AI,mistral-5-0-nano,0.105,0.3,,,community
+2026-12-17T22:00:01Z,new,EU,Mistral AI,mistral-5-flash,0.21,0.6,,,community
+2026-12-17T22:00:01Z,new,EU,Mistral AI,mistral-5-nano,0.105,0.3,,,community

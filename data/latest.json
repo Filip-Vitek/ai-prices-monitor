@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-17T12:55:51Z",
-  "model_count": 348,
+  "checked_at_utc": "2026-12-17T22:00:01Z",
+  "model_count": 352,
   "models": {
     "anthropic::claude-fable-5": {
       "input_usd_per_1m": 10.0,
@@ -1066,6 +1066,38 @@
       "provider": "Mistral AI",
       "region": "EU",
       "released": "2025-12-02",
+      "source": "community"
+    },
+    "mistral::mistral-5-0-flash": {
+      "input_usd_per_1m": 0.21,
+      "model": "mistral-5-0-flash",
+      "output_usd_per_1m": 0.6,
+      "provider": "Mistral AI",
+      "region": "EU",
+      "source": "community"
+    },
+    "mistral::mistral-5-0-nano": {
+      "input_usd_per_1m": 0.105,
+      "model": "mistral-5-0-nano",
+      "output_usd_per_1m": 0.3,
+      "provider": "Mistral AI",
+      "region": "EU",
+      "source": "community"
+    },
+    "mistral::mistral-5-flash": {
+      "input_usd_per_1m": 0.21,
+      "model": "mistral-5-flash",
+      "output_usd_per_1m": 0.6,
+      "provider": "Mistral AI",
+      "region": "EU",
+      "source": "community"
+    },
+    "mistral::mistral-5-nano": {
+      "input_usd_per_1m": 0.105,
+      "model": "mistral-5-nano",
+      "output_usd_per_1m": 0.3,
+      "provider": "Mistral AI",
+      "region": "EU",
       "source": "community"
     },
     "mistral::mistral-code-agent-latest": {
