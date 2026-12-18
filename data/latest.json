@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T22:00:01Z",
+  "checked_at_utc": "2026-12-18T12:36:45Z",
   "model_count": 352,
   "models": {
     "anthropic::claude-fable-5": {
@@ -1090,6 +1090,7 @@
       "output_usd_per_1m": 0.6,
       "provider": "Mistral AI",
       "region": "EU",
+      "released": "2026-12-17",
       "source": "community"
     },
     "mistral::mistral-5-nano": {
@@ -1098,6 +1099,7 @@
       "output_usd_per_1m": 0.3,
       "provider": "Mistral AI",
       "region": "EU",
+      "released": "2026-12-17",
       "source": "community"
     },
     "mistral::mistral-code-agent-latest": {
