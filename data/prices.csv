@@ -690,3 +690,8 @@ timestamp_utc,event,region,provider,model,input_usd_per_1m,output_usd_per_1m,pre
 2026-12-17T22:00:01Z,new,EU,Mistral AI,mistral-5-nano,0.105,0.3,,,community
 2026-12-18T21:54:40Z,new,USA,Google (Gemini),gemini-4-helium-eap,1.5,7.5,,,community
 2026-12-18T21:54:40Z,new,USA,Google (Gemini),gemini-helium,1.5,7.5,,,community
+2026-12-22T00:28:30Z,new,USA,Anthropic,claude-opus-5-6,4.0,20.0,,,community
+2026-12-22T00:28:30Z,new,USA,Anthropic,claude-sonnet-5-6,2.0,10.0,,,community
+2026-12-22T00:28:30Z,new,USA,OpenAI,gpt-6.2-cyber,40.0,200.0,,,community
+2026-12-22T00:28:30Z,new,USA,OpenAI,gpt-6.3-astra-law,8.0,40.0,,,community
+2026-12-22T00:28:30Z,removed,USA,Google (Gemini),gemini-4-helium-eap,,,1.5,7.5,community
