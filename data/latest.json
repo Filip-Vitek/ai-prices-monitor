@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T13:54:30Z",
+  "checked_at_utc": "2026-12-22T23:00:06Z",
   "model_count": 357,
   "models": {
     "anthropic::claude-fable-5": {
@@ -467,7 +467,7 @@
       "provider": "DeepSeek",
       "region": "China",
       "released": "2026-12-14",
-      "source": "community"
+      "source": "vendor"
     },
     "deepseek::deepseek-r1": {
       "input_usd_per_1m": 0.55,
@@ -526,7 +526,7 @@
       "provider": "DeepSeek",
       "region": "China",
       "released": "2026-08-13",
-      "source": "community"
+      "source": "vendor"
     },
     "gemini::deep-research-max-preview-04-2026": {
       "input_usd_per_1m": 2.0,
@@ -3134,7 +3134,7 @@
   "sources": {
     "anthropic": "fallback: community",
     "dashscope": "fallback: community",
-    "deepseek": "fallback: community",
+    "deepseek": "vendor (2 models)",
     "gemini": "fallback: community",
     "minimax": "fallback: community",
     "mistral": "fallback: community",
