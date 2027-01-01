@@ -695,3 +695,9 @@ timestamp_utc,event,region,provider,model,input_usd_per_1m,output_usd_per_1m,pre
 2026-12-22T00:28:30Z,new,USA,OpenAI,gpt-6.2-cyber,40.0,200.0,,,community
 2026-12-22T00:28:30Z,new,USA,OpenAI,gpt-6.3-astra-law,8.0,40.0,,,community
 2026-12-22T00:28:30Z,removed,USA,Google (Gemini),gemini-4-helium-eap,,,1.5,7.5,community
+2027-01-01T14:53:36Z,change,USA,Google (Gemini),gemini-3.6-flash,1.5,7.5,0.75,3.75,community
+2027-01-01T14:53:36Z,change,USA,Google (Gemini),gemini-3.8-flash,1.5,7.5,0.75,3.75,community
+2027-01-01T14:53:36Z,change,USA,Google (Gemini),gemini-flash-latest,1.5,7.5,0.75,3.75,community
+2027-01-01T14:53:36Z,change,USA,Google (Gemini),gemini-robotics-er-2-preview,2.0,10.0,1.0,5.0,community
+2027-01-01T14:53:36Z,change,USA,Google (Gemini),gemini-robotics-er-2-streaming-preview,2.0,10.0,1.0,5.0,community
+2027-01-01T14:53:36Z,new,USA,xAI,grok-5-beta,1.0,3.0,,,community

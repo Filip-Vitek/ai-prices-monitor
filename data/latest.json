@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-31T23:30:37Z",
-  "model_count": 357,
+  "checked_at_utc": "2027-01-01T14:53:36Z",
+  "model_count": 358,
   "models": {
     "anthropic::claude-fable-5": {
       "input_usd_per_1m": 10.0,
@@ -654,9 +654,9 @@
       "source": "community"
     },
     "gemini::gemini-3.6-flash": {
-      "input_usd_per_1m": 0.75,
+      "input_usd_per_1m": 1.5,
       "model": "gemini-3.6-flash",
-      "output_usd_per_1m": 3.75,
+      "output_usd_per_1m": 7.5,
       "provider": "Google (Gemini)",
       "region": "USA",
       "released": "2026-07-21",
@@ -672,9 +672,9 @@
       "source": "community"
     },
     "gemini::gemini-3.8-flash": {
-      "input_usd_per_1m": 0.75,
+      "input_usd_per_1m": 1.5,
       "model": "gemini-3.8-flash",
-      "output_usd_per_1m": 3.75,
+      "output_usd_per_1m": 7.5,
       "provider": "Google (Gemini)",
       "region": "USA",
       "released": "2026-09-02",
@@ -733,9 +733,9 @@
       "source": "community"
     },
     "gemini::gemini-flash-latest": {
-      "input_usd_per_1m": 0.75,
+      "input_usd_per_1m": 1.5,
       "model": "gemini-flash-latest",
-      "output_usd_per_1m": 3.75,
+      "output_usd_per_1m": 7.5,
       "provider": "Google (Gemini)",
       "region": "USA",
       "released": "2026-09-02",
@@ -810,17 +810,17 @@
       "source": "community"
     },
     "gemini::gemini-robotics-er-2-preview": {
-      "input_usd_per_1m": 1.0,
+      "input_usd_per_1m": 2.0,
       "model": "gemini-robotics-er-2-preview",
-      "output_usd_per_1m": 5.0,
+      "output_usd_per_1m": 10.0,
       "provider": "Google (Gemini)",
       "region": "USA",
       "source": "community"
     },
     "gemini::gemini-robotics-er-2-streaming-preview": {
-      "input_usd_per_1m": 1.0,
+      "input_usd_per_1m": 2.0,
       "model": "gemini-robotics-er-2-streaming-preview",
-      "output_usd_per_1m": 5.0,
+      "output_usd_per_1m": 10.0,
       "provider": "Google (Gemini)",
       "region": "USA",
       "source": "community"
@@ -2925,6 +2925,14 @@
       "provider": "xAI",
       "region": "USA",
       "released": "2026-09-21",
+      "source": "community"
+    },
+    "xai::grok-5-beta": {
+      "input_usd_per_1m": 1.0,
+      "model": "grok-5-beta",
+      "output_usd_per_1m": 3.0,
+      "provider": "xAI",
+      "region": "USA",
       "source": "community"
     },
     "xai::grok-build-0.1": {
